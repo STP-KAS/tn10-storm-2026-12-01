@@ -57,3 +57,5 @@ At 18:50Z eighteen lanes included 2,125.2, p50 308. They paused when the desk me
 The same CPU miner was started again at 21:10Z, and stopped whenever the desk template fell under 100 transactions. The 21:11Z minute included 2,018, p50 308. The 21:14Z minute included 2,525.6, p50 361, max 1,214. The next minutes held about 2,220 to 2,488 with a full median block. At 21:22Z inclusion was 2,092.4, p50 308, and the desk mempool was 616 while the template was still full. Twelve miner threads did not raise that. Not 4,000. Best minute is 2,525.6.
 
 At 22:03:48Z the desk kaspad crashed with an access violation. The log has no panic. The last line was normal acceptance, about 1,316 unique tx/s. It was started again. That is not the run 3 restart. The two catch-up minutes were 59.5 and 64.5 included, p50 2 and 3.
+
+At 22:35:05Z it crashed again, same code, while pruning. The minutes just before included 1,786.1, 1,657.8, 1,538.2, and 1,261.8, p50 303 to 377. It was started again. Not 4,000.
