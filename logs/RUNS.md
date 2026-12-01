@@ -48,6 +48,6 @@ Partial minute 08:18Z was about 2,100 submit-OK/s with zero rejects. Full minute
 
 ## Run 11
 
-2026-12-01T16:17:31Z. Open. Ten lanes on the faster of the two public kaspads, offer 600. First full minute 157,490 submit-OK, zero rejects. Inclusion on the following minutes was 1,876, 2,110.2, and 2,036. A later minute, 16:41Z, included 2,302.8 tx/s with 157,365 submit-OK.
+2026-12-01T16:17:31Z. Open. Ten lanes on the faster of the two public kaspads, offer 600. First full minute 157,490 submit-OK, zero rejects. Inclusion on the following minutes was 1,876, 2,110.2, and 2,036. A later minute, 16:41Z, included 2,302.8 tx/s with 157,365 submit-OK. The 17:21Z minute included 2,452.8 tx/s, p50 410. Ten lanes on the fast kaspad were cut after its mempool passed 200,000.
 
-Adding sockets past that point slowed the kaspad instead of raising inclusion. A CPU miner pointed at the desk then had blocks accepted, and the median chain block fell to 2 accepted transactions. Inclusion fell under 500. The miner was stopped. The desk node was not restarted. At 16:55Z inclusion was 391.9 and the median chain block held 42 transactions. Not 4,000.
+Adding sockets past that point slowed the kaspad instead of raising inclusion. A CPU miner pointed at the desk then had blocks accepted, and the median chain block fell to 2 accepted transactions. Inclusion fell under 500. The miner was stopped. The desk node was not restarted. At 16:55Z inclusion was 391.9 and the median chain block held 42 transactions. By 17:32Z the median block was full again (p50 306) and inclusion was 1,584.6, with the desk mempool near 11,000. Not 4,000.
