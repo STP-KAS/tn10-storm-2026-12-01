@@ -1,0 +1,47 @@
+# Payment-only runs, 1 Dec 2026
+
+Question: 4,000 tx/s accepted on the desk node for 60 minutes, then 180 minutes more without a stop. Payments only. Testnet-10. Counts only.
+
+## Run 1
+
+Started 2026-12-01T07:25:58Z. Four lanes, offer 1,000 each. Stopped in the first minute.
+
+The fee rate climbed from 1 to 1,000 sompi/gram because the first rejects were classed as fee, and the lane raised the rate for every coin. No scored chain minute. Bag before the burst was about 10,059 tKAS. After it, about 9,754 tKAS in 1,206 coins.
+
+## Run 2
+
+Not started. A keeper exited before an arm line. 2026-12-01T07:53:03Z.
+
+## Run 3
+
+Lane 0 armed at 2026-12-01T07:45:55Z with 17 coins, fee 169,000 sompi, offer 500. One minute logged 3,986 submit-OK. A second start of the same lane hit already-accepted. Eight lanes then left about 60,000 transactions in the desk mempool. Chain blocks stayed sparse (max 65 tx). The desk node was restarted. That restart is a miss. Do not restart it again.
+
+## Run 4
+
+Lane 0 produced no arm line. It was stuck before submit. Stopped. No second copy was started.
+
+## Run 5
+
+2026-12-01T08:05:13Z. One sender, offer 20, priority fee 200,000 sompi, on the payment key. It reported 17.5 tx/s, one input, two outputs, about 1,032 available UTXOs. No reject line. Stopped after the probe. Desk mempool was 0 again after the stop.
+
+## Run 6
+
+2026-12-01T08:06:41Z. Same sender on the treasury key, offer 4,000, priority fee 200,000 sompi. The key has about 3.1 million UTXOs, so it consolidated 8 inputs into 1 output and reported about 65 tx/s. Outputs stayed on that key. Stopped. The desk node was not restarted.
+
+## Run 7
+
+2026-12-01T08:11:28Z. Same consolidator, outputs aimed at the payment key. It selected the largest coins first (about 16,900 tKAS average in the opening sample) and had not settled a rate. Stopped. The desk node was not restarted.
+
+## Run 8
+
+2026-12-01T08:18:28Z. Six lanes, 726 coins each, 1,330,111 tKAS in the snapshot, coins under the 100,000 tKAS line. Fee 169,000 sompi. Three lanes on each of two unique public kaspads. Offer 667 each.
+
+Partial minute 08:18Z was about 2,100 submit-OK/s with zero rejects. Full minute 08:20Z: 101,640 submit-OK, 1,694/s, zero rejects. Desk inclusion 2,389.5 tx/s at 08:19Z and 2,152.5 tx/s at 08:20Z, mempool 1,346 then 1,525. One kaspad took about 400/s per lane and the other about 160/s. Stopped to add the desk node as a third kaspad. Pools were not rebuilt while those chains were still in the mempool.
+
+## Run 9
+
+2026-12-01T08:25:21Z. Nine lanes on 4,346 coins. Three lanes on each of the two public kaspads and three on the desk node. Offers 200, 600 and 800. The desk mempool reached about 64,000 within 15 seconds and every lane paused. A chain sample while paused showed about 238 tx/s. The desk lanes were stopped. The mempool then fell from about 58,000 to 15 over roughly 25 minutes. Desk inclusion during the drain was about 80 to 110 tx/s. The desk node was not restarted. No new snapshot was taken while that mempool was still full.
+
+## Run 10
+
+2026-12-01T08:50:33Z. Still sending when this page was written. Six lanes, two public kaspads, three senders each, offer 667. Snapshot 4,346 coins, 1,329,131 tKAS, none at or above 100,000 tKAS. Fee 169,000 sompi. First full minute, 08:51Z: 111,207 submit-OK. Desk inclusion that minute 2,029.4 tx/s, 298 chain blocks, p50 308, max 1,089, mempool 1,619. A minute later the mempool was 2,688. This is the shape that held in run 8. It is not 4,000.
