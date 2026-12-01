@@ -44,4 +44,10 @@ Partial minute 08:18Z was about 2,100 submit-OK/s with zero rejects. Full minute
 
 ## Run 10
 
-2026-12-01T08:50:33Z. Still sending when this page was written. Six lanes, two public kaspads, three senders each, offer 667. Snapshot 4,346 coins, 1,329,131 tKAS, none at or above 100,000 tKAS. Fee 169,000 sompi. First full minute, 08:51Z: 111,207 submit-OK. Desk inclusion that minute 2,029.4 tx/s, 298 chain blocks, p50 308, max 1,089, mempool 1,619. A minute later the mempool was 2,688. This is the shape that held in run 8. It is not 4,000.
+2026-12-01T08:50:33Z. Six lanes, two public kaspads, three senders each, offer 667. Snapshot 4,346 coins, 1,329,131 tKAS, none at or above 100,000 tKAS. Fee 169,000 sompi. First full minute, 08:51Z: 111,207 submit-OK. Desk inclusion that minute 2,029.4 tx/s, 298 chain blocks, p50 308, max 1,089, mempool 1,619. A minute later the mempool was 2,688. The same shape was still near 1,600 to 2,050 included just before 16:15Z, mempool under 1,200. Stopped then, with the mempool near empty. Not 4,000.
+
+## Run 11
+
+2026-12-01T16:17:31Z. Open. Ten lanes on the faster of the two public kaspads, offer 600. First full minute 157,490 submit-OK, zero rejects. Inclusion on the following minutes was 1,876, 2,110.2, and 2,036. A later minute, 16:41Z, included 2,302.8 tx/s with 157,365 submit-OK.
+
+Adding sockets past that point slowed the kaspad instead of raising inclusion. A CPU miner pointed at the desk then had blocks accepted, and the median chain block fell to 2 accepted transactions. Inclusion fell under 500. The miner was stopped. The desk node was not restarted. At 16:55Z inclusion was 391.9 and the median chain block held 42 transactions. Not 4,000.
