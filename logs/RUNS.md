@@ -65,3 +65,5 @@ On 2 Dec the coins in lanes 102 to 109 reached the 1 tKAS park. Inclusion fell f
 At 06:12Z on 2 Dec the question changed. Hold about 1,000 included per second until 11:12Z, then stop this run. The sixteen desk lanes 110 to 125 were still accepting about 3,860 each minute with zero orphans. The 06:11Z minute included 1,200.8, p50 301, mempool 207. Paused lanes were stopped so they would not resume and leave that band. The desk node was not restarted.
 
 At 07:31Z lanes 110 to 125 were replaced with lanes 142 to 157, same shape, 75 fresh coins each. The old lanes were not restarted from the JSON. The 07:31Z minute included 1,143.7. The 07:32Z minute included 1,127.8, p50 302, with zero orphans on the new lanes. The desk node was not restarted.
+
+After 11:12Z the next question is about 2,000 included per second until 16:12Z, at 300 sompi per gram. Lanes 158 to 173 were funded at 08:46Z with about 188 coins each and were not started. The 1,000 hold continues until 11:12Z.
