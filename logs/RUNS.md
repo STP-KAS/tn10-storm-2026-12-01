@@ -67,3 +67,5 @@ At 06:12Z on 2 Dec the question changed. Hold about 1,000 included per second un
 At 07:31Z lanes 110 to 125 were replaced with lanes 142 to 157, same shape, 75 fresh coins each. The old lanes were not restarted from the JSON. The 07:31Z minute included 1,143.7. The 07:32Z minute included 1,127.8, p50 302, with zero orphans on the new lanes. The desk node was not restarted.
 
 After 11:12Z the next question is about 2,000 included per second until 16:12Z, at 300 sompi per gram. Lanes 158 to 173 were funded at 08:46Z with about 188 coins each and were not started. The 1,000 hold continues until 11:12Z.
+
+At 10:06Z the desk kaspad panicked while pruning and exited. It was started again. That is not a mempool wipe. Lanes 142 to 157 were stopped and were not restarted from the JSON. Lanes 174 to 189 replaced them at the same rate and the minimum fee. The 10:11Z minute included 1,158.7, p50 243, mempool 726, with zero orphans.
