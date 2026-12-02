@@ -81,3 +81,5 @@ At 14:51Z lanes 190 to 203 were replaced before the park. Lanes 204 to 217, abou
 At 16:56Z lanes 204 to 217 were replaced before the park. Lanes 218 to 231, about 289 coins each, same fee and rate. The 16:57Z minute included 2,104.6, p50 308, mempool 548, with zero orphans. These coins cover the hold through 19:00Z. The desk node was not restarted.
 
 At 18:07Z the fee doubled to 600 sompi per gram and the end moved to 23:00Z, which is 24:00 local. Eighteen lanes were started. The mempool reached about 31,000 and the lanes paused, so four were stopped. Fourteen lanes remain. The 18:10Z minute included 1,948.8, p50 308, mempool 2,242, with zero orphans. The desk node was not restarted.
+
+At 18:32Z four lanes were added beside those fourteen. The fourteen were not stopped. The 18:33Z minute included 2,431.5, p50 308, mempool 5,231. That is about 30 percent above the 1,900 band. Fee 600. Zero orphans. The desk node was not restarted.
