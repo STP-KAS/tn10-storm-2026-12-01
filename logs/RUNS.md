@@ -77,3 +77,5 @@ The triple fee spends a 20 tKAS coin in about a third of the time. Those lanes r
 At 13:07Z the end moved from 16:12Z to 19:00Z, which is 20:00 local. Same shape: about 2,000 included, fee 300 sompi per gram. The 13:06Z minute included 1,894.5, p50 308, mempool 680.
 
 At 14:51Z lanes 190 to 203 were replaced before the park. Lanes 204 to 217, about 296 coins each, same fee and rate. The swap minute included 1,766.9. The 14:52Z minute included 1,953.6, p50 308, mempool 874, with zero orphans. The desk node was not restarted. The old lanes were not restarted from the JSON.
+
+At 16:56Z lanes 204 to 217 were replaced before the park. Lanes 218 to 231, about 289 coins each, same fee and rate. The 16:57Z minute included 2,104.6, p50 308, mempool 548, with zero orphans. These coins cover the hold through 19:00Z. The desk node was not restarted.
