@@ -71,3 +71,5 @@ After 11:12Z the next question is about 2,000 included per second until 16:12Z, 
 At 10:06Z the desk kaspad panicked while pruning and exited. It was started again. That is not a mempool wipe. Lanes 142 to 157 were stopped and were not restarted from the JSON. Lanes 174 to 189 replaced them at the same rate and the minimum fee. The 10:11Z minute included 1,158.7, p50 243, mempool 726, with zero orphans.
 
 At 11:13Z the priority-fee set started. Lanes 158 to 173, fee 300 sompi per gram, rate 150. The first full minute with all sixteen, 11:15Z, included 2,518.8 and the desk mempool was climbing. Two lanes were stopped. The 11:16Z minute included 1,994.3, p50 419, mempool 2,026, with zero orphans. Fourteen lanes remain. This hold runs until 16:12Z. The desk node was not restarted for the switch.
+
+The triple fee spends a 20 tKAS coin in about a third of the time. Those lanes reached the 1 tKAS park at 12:45Z. The 12:44Z minute included 1,582.5 and the next minute was 60. New lanes 190 to 203, about 296 coins each, same fee and rate, replaced them. The 12:47Z minute included 2,017.5, p50 308, mempool 5,359, with zero orphans. The desk node was not restarted.
