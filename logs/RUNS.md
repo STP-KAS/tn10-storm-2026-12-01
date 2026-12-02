@@ -83,3 +83,5 @@ At 16:56Z lanes 204 to 217 were replaced before the park. Lanes 218 to 231, abou
 At 18:07Z the fee doubled to 600 sompi per gram and the end moved to 23:00Z, which is 24:00 local. Eighteen lanes were started. The mempool reached about 31,000 and the lanes paused, so four were stopped. Fourteen lanes remain. The 18:10Z minute included 1,948.8, p50 308, mempool 2,242, with zero orphans. The desk node was not restarted.
 
 At 18:32Z four lanes were added beside those fourteen. The fourteen were not stopped. The 18:33Z minute included 2,431.5, p50 308, mempool 5,231. That is about 30 percent above the 1,900 band. Fee 600. Zero orphans. The desk node was not restarted.
+
+The mempool kept rising: 10,221 at 18:34Z, 17,841 at 18:35Z, 23,683 at 18:36Z, and about 29,500 just after. The four added lanes were stopped so the fourteen would not stay paused. A later try with two lanes lifted the mempool from about 1,000 to about 9,700 in a minute, and those two were stopped as well. The 18:39Z minute included 1,931.1, p50 308. The next 30 percent was not started. The hold now runs until 01:00Z on 3 Dec, which is 02:00 in Brussels.
