@@ -69,3 +69,5 @@ At 07:31Z lanes 110 to 125 were replaced with lanes 142 to 157, same shape, 75 f
 After 11:12Z the next question is about 2,000 included per second until 16:12Z, at 300 sompi per gram. Lanes 158 to 173 were funded at 08:46Z with about 188 coins each and were not started. The 1,000 hold continues until 11:12Z.
 
 At 10:06Z the desk kaspad panicked while pruning and exited. It was started again. That is not a mempool wipe. Lanes 142 to 157 were stopped and were not restarted from the JSON. Lanes 174 to 189 replaced them at the same rate and the minimum fee. The 10:11Z minute included 1,158.7, p50 243, mempool 726, with zero orphans.
+
+At 11:13Z the priority-fee set started. Lanes 158 to 173, fee 300 sompi per gram, rate 150. The first full minute with all sixteen, 11:15Z, included 2,518.8 and the desk mempool was climbing. Two lanes were stopped. The 11:16Z minute included 1,994.3, p50 419, mempool 2,026, with zero orphans. Fourteen lanes remain. This hold runs until 16:12Z. The desk node was not restarted for the switch.
