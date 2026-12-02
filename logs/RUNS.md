@@ -109,3 +109,5 @@ Four desk lanes were added while the mempool was under 1,000 and the template wa
 Five lanes emptied together and the 21:29Z minute included 1,553. The replacements accepted with zero orphans. The 21:31Z minute included 2,427.9, p50 320, mempool 2,345. One fresh lane was added at fee 1,800. The 21:32Z minute included 2,393.6 and the mempool reached 11,222. The 21:33Z minute included 2,449.9, p50 308, mempool 7,578, and the mempool was falling. Seventeen desk lanes. The desk node was not restarted.
 
 The block rate then rose. The 21:51Z minute included 2,893.6, p50 410, mempool 2,471. The 21:52Z minute included 3,583.2, p50 465, mempool 1,542. The 21:53Z minute included 3,208, p50 472, mempool 1,354. Seventeen lanes stayed up. No lane was added for that rise, and none was stopped. The desk node was not restarted.
+
+The fee was doubled to 3,600 sompi per gram. New desk lanes were started at that fee. The 1,800 lanes were stopped after the new lanes accepted. The 22:05Z minute included 2,778.1, p50 495, mempool 4,074. Seventeen desk lanes, zero orphans on the new fee. The desk node was not restarted.
